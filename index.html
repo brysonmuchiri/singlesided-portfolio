@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Bryson Portfolio</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fas fa-home"></i> <!-- Home icon as per Task 8 -->
+            Bryson
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#recommendations">Recommendations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="profile-container"></div>
+              <img src="https://via.placeholder.com/180?text=Bryson" alt="Bryson Profile" class="profile-img"/>
+              <div class="profile-text">
+                <h1>Hi, I'm Bryson!👋🏻</h1>
+                <p>
+                    Aspiring Front-End Developer based in Nairobi, Kenya. I have hands-on experience building responsive websites and single-page applications using HTML, CSS, and JavaScript.
+                </p>
+              </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <p>HTML</p>
+                <small>2 years experience</small>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <p>CSS</p>
+                <small>2 years experience</small>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js-square"></i>
+                <p>JavaScript</p>
+                <small>1.5 years experience</small>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-react"></i>
+                <p>React</p>
+                <small>1 year experience</small>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-mobile-alt"></i>
+                <p>Responsive Design</p>
+                <small>1.5 years experience</small>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-paint-brush"></i>
+                <p>UI Basics</p>
+                <small>1 year experience</small>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https..."alt="Project 1"/>
+                    <div class="project-info">
+                        <h3>Personal Finance Tracker</h3>
+                        <p>Web app to track expenses/income with charts (HTML, CSS, JS, Chart.js).</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://..." alt="Project 2"/>
+                    <div class="project-info">
+                        <h3>Weather Dashboard</h3>
+                        <p>Real-time weather fetcher from API with dynamic UI.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://..." alt="Project 3"/>
+                    <div class="project-info">
+                        <h3>Product Landing Page</h3>
+                        <p>Responsive e-commerce style page with filtering and animations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="recommendations">
+            <h2>Recommendations</h2>
+            <div id="rec-list" class="recommendations">
+                <div class="rec-card">
+                    <p>"Bryson writes clean, maintainable code and pays great attention to detail."</p>
+                    <p><strong>- Course Peer, John</strong></p>
+                </div>
+                <div class="rec-card">
+                    <p>"Strong understanding of responsive layouts. Recommended!"</p>
+                    <p><strong>- Mentor, Sarah</strong></p>
+                </div>
+                <div class="rec-card">
+                    <p>"Quick learner who implemented feedback effectively."</p>
+                    <p><strong>- Collaborator, Mike</strong></p>
+                </div>
+            </div>
+
+            <h3>Add a Recommendation</h3>
+            <form id="rec-form">
+                <input type="text" id="rec-name" placeholder="Your Name" required/>
+                <textarea id="rec-text" placeholder="Your recommendation..." rows="4" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&,copy; 2026 Bryson | Built for IBM Skills Network Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
